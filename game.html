@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Философия – познавательная игра</title>
+    <link
+        href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+        rel="stylesheet" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+    <link rel="manifest" href="favicons/site.webmanifest">
+    <link rel="mask-icon" href="favicons/safari-pinned-tab.svg" color="#1a1a1a">
+    <meta name="msapplication-TileColor" content="#2b5797">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="/game/style-preloader.css">
+    <link rel="stylesheet" href="/game/game.css">
+    <script src="/game/data.js" type="module" defer></script>
+    <script src="/game/game.js" type="module" defer></script>
+</head>
+
+<body>
+    <div id="preloader" class="preloader">
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+    <div class="start">
+        <div class="content">
+            <h1 class="title">
+                <span style="--del: 0s">Ф</span>
+                <span style="--del: 0.2s">и</span>
+                <span style="--del: 0.4s">л</span>
+                <span style="--del: 0.6s">о</span>
+                <span style="--del: 0.8s">с</span>
+                <span style="--del: 1s">о</span>
+                <span style="--del: 1.2s">ф</span>
+                <span style="--del: 1.4s">и</span>
+                <span style="--del: 1.6s">я</span>
+            </h1>
+            <p>познавательная игра</p>
+            <button class="btn">Начать игру</button>
+            <button class="btn myResultsBtn">Мои результаты</button>
+            <a href="index.html" class="btn" style="margin-top: 10px;">На сайт</a>
+        </div>
+        <div class="myResults">
+            <h2 class="title">Результаты игры</h2>
+            <ul class="myResults__list">
+            </ul>
+            <div class="myResults__box">
+                <p class="myResults__globalTime"></p>
+                <button class="btn myResults__null-btn hidden">Обнулить</button>
+            </div>
+        </div>
+        <div class="thinker">
+            <img class="start__img" src="game/img/thinker.webp" alt="thinker">
+        </div>
+        <div class="aristotel">
+            <img class="start__img" src="game/img/aristotel.webp" alt="aristotel">
+        </div>
+        <div class="nietzsche">
+            <img class="start__img" src="game/img/nietzsche.webp" alt="nietzsche">
+        </div>
+        <div class="kant">
+            <img class="start__img" src="game/img/kant.webp" alt="kant">
+        </div>
+        <div class="level">
+            <h2 class="title"><span>Уровни</span></h2>
+            <div class="level__inner">
+                <div class="page page1" data-id="1">
+                    <div class="level__item" data-id="Платон">
+                        <span class="level__num"></span>
+                        <strong>Платон</strong>
+                        <p class="level__description">Исследуйте идеи Платона о реальности и восприятии.</p>
+                    </div>
+                    <div class="level__item" data-id="Аристотель">
+                        <span class="level__num"></span>
+                        <strong>Аристотель</strong>
+                        <p class="level__description">Погрузитесь в этические размышления Аристотеля.</p>
+                    </div>
+                    <div class="level__item" data-id="Декарт">
+                        <span class="level__num"></span>
+                        <strong>Декарт</strong>
+                        <p class="level__description">Исследуйте идеи Декарта о душе и теле</p>
+                    </div>
+                    <div class="level__item" data-id="Иммануил Кант">
+                        <span class="level__num"></span>
+                        <strong>Иммануил Кант</strong>
+                        <p class="level__description">Погрузитесь в критическую философию Канта.</p>
+                    </div>
+                </div>
+                <div class="page page2 hidden" data-id="2">
+                    <div class="level__item" data-id="Шопенгауэр">
+                        <span class="level__num"></span>
+                        <strong>Шопенгауэр</strong>
+                        <p class="level__description"> Исследуйте идеи Шопенгауэра о реальности</p>
+                    </div>
+                    <div class="level__item" data-id="Ницше">
+                        <span class="level__num"></span>
+                        <strong>Ницше</strong>
+                        <p class="level__description"> Погрузитесь в этические размышления Фридриха Ницше</p>
+                    </div>
+                    <div class="level__item" data-id="Сартр">
+                        <span class="level__num"></span>
+                        <strong>Экзистенциализм Сартра</strong>
+                        <p class="level__description"> Исследуйте идеи экзистенциализма Жана-Поля Сартра.</p>
+                    </div>
+                </div>
+                <div class="pages">
+                    <span class="active" data-id="1">1</span>
+                    <span data-id="2">2</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <p class="questionResult"></p>
+    <div class="game">
+        <div class="modal">
+            <div class="modal__inner">
+                <h2 class="title">Победа!</h2>
+                <a class="btn" href="#">Перейти на следующий уровень</a>
+                <a class="btn toMenu-btn timeOutToMenu" href="#">На главное меню</a>
+            </div>
+        </div>
+        <div class="game__inner">
+            <h2 class="title"></h2>
+            <div class="game__inner-content">
+                <h3></h3>
+
+                <div class="timer">
+                    <div class="timer__body">15c</div>
+                    <div class="timer__bg"></div>
+                </div>
+
+                <div class="game__inner-answers">
+                    <p></p>
+                    <p></p>
+                    <p></p>
+                    <p></p>
+                </div>
+                <button class="btn">Ответить</button>
+            </div>
+            <div class="counter">
+                <p style="margin-bottom: 10px;">
+                    <span class="count">0</span>
+                    <span class="trues">правильных</span>
+                    из
+                    <span class="quantity"></span>
+                </p>
+                <p>
+                    Количество ошибок: <span class="falses">0</span>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="win">
+        <div class="win__inner">
+            <h2 class="title">
+                <span style="--del: 0s">П</span>
+                <span style="--del: 0.2s">о</span>
+                <span style="--del: 0.4s">б</span>
+                <span style="--del: 0.6s">е</span>
+                <span style="--del: 0.8s">д</span>
+                <span style="--del: 1s">а</span>
+                <span style="--del: 1.2s">!</span>
+            </h2>
+            <p>Поздравялем вас с прохождением нашей игры!</p>
+            <p>Теперь вы можете претендовать на звание "Философа"! :)</p>
+            <button class="btn win__btn">Перейти на главное меню</button>
+        </div>
+    </div>
+
+    <div class="prev">
+        <p>&#10094;</p>
+    </div>
+
+
+</body>
+
+</html>
